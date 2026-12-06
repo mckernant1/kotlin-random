@@ -3,19 +3,7 @@ package com.mckernant1.leetcode
 import java.math.BigInteger
 
 
-class ListNode(var `val`: Int) {
-    var next: ListNode? = null
 
-    override fun toString(): String {
-        var cur: ListNode? = this
-        var str = ""
-        while (cur != null) {
-            str += cur.`val`
-            cur = cur.next
-        }
-        return str
-    }
-}
 
 fun main() {
     println(toListNode(BigInteger.valueOf(342)))
